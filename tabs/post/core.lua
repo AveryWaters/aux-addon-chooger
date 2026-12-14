@@ -46,13 +46,13 @@ end
 do
 	local bid_selections, buyout_selections = {}, {}
 	function get_bid_selection()
-		return bid_selections[selected_item.key]
+		return selected_item and bid_selections[selected_item.key]
 	end
 	function set_bid_selection(record)
 		bid_selections[selected_item.key] = record
 	end
 	function get_buyout_selection()
-		return buyout_selections[selected_item.key]
+		return selected_item and buyout_selections[selected_item.key]
 	end
 	function set_buyout_selection(record)
 		buyout_selections[selected_item.key] = record
